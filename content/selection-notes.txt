@@ -169,3 +169,39 @@
 169|take 是拿取的通用表达；grab 突出迅速抓取；grasp 突出抓住抓牢；grip 突出持续紧握；clasp 常用于双手相握、握手或抱紧。grasp 与 grip 可以重叠，不存在固定力度等级；grab 也不必然粗暴。grasp an idea 是理解想法，不能按抓握动作直译。
 170|symposium 通常偏正式的专题学术交流，常有多位专家报告；seminar 既可指大学研讨课，也可指专业研讨或培训活动。两者都可有演讲和讨论，不能绝对按人数、规模或互动程度划分。symposium 的复数可用 symposia 或 symposiums；seminar 的复数是 seminars。
 171|设定一个前提再推理或行动，常用 assume；依据常理、线索或规则作出推定，常用 presume；委婉说“我想……”或提出假设，常用 suppose；信息不足只能猜或估，常用 guess。assume 和 presume 在不少语境里可以互换；这四个词没有固定的把握度排名。
+172|correct 是纠正错误的通用词，适用于答案、拼写和说法。rectify 较正式，常强调采取措施补救问题或恢复正确状态，如 rectify a billing error。两者都能接 error 或 mistake。
+173|avert 常指阻止迫近的灾难或危机；prevent 是通用的防止，也可说 prevent someone from doing something。avoid 是避免接触或设法不发生，evade 强调躲开追捕、责任或问题。ward off 强调挡开或抵御威胁，forestall 强调提前采取行动以阻止某事。avert one's gaze 是把视线移开。
+174|measure 常指用工具或标准测出数值。estimate 常指根据已有信息估算数量、时间或费用。gauge 既可指用仪器测量，也常指依据迹象判断人的反应、兴趣或形势，如 gauge public reaction；名词 a gauge 可以指仪表。
+175|签证、合同到达有效期终点通常用 expire。会员资格、保单或权利因未续办而失效，常用 lapse。两者可见于同一类事物，区别在句子强调到期还是未维持有效。
+176|incur 常接 costs、losses、debt 或 a penalty，强调实际产生或承担后果。court 作动词时可接 danger、disaster 或 controversy，表示行为容易招来不良后果，也可接 support，表示主动争取。courts 是 court 的第三人称单数形式，也可作名词复数。
+177|static 侧重状态或数值保持不变，可以是中性的。stagnant 常指本应流动、增长或发展的事物停滞，通常带负面意味，如 stagnant water 或 a stagnant economy。
+178|custom 常指一个群体沿袭的习俗；convention 侧重大家约定俗成的做法或规则。当地节日习俗常用 custom，科学符号或写作惯例常用 convention，礼仪传统有时两词皆可。
+179|合谋者之间的秘密协作用 conspire with，策划目标用 conspire to do。plot 侧重秘密制定计划，scheme 常带为私利耍手段的意味，intrigue 作动词表示密谋时较少见，常用 intrigue against。contrive 较正式，常指费心设法做到某事；动词 intrigue 更常见的含义是“激起好奇心”。
+180|optimum 强调在既定目标及条件下最有利，常见于温度、速度、产量。prime 强调首要、优质或特别合适，如 prime concern、prime location。the optimum 可作名词，in one's prime 指处于全盛时期。
+181|futile 强调努力不可能或很难产生想要的结果。a vain attempt 同样可指徒劳的一次尝试；固定表达 in vain 表示做了也没成功。vain 形容人还可表示虚荣、自负。
+182|dominant 常指占优势、有控制力或影响力强。predominant 多指分布或比例上最常见、最主要。两者均可形容 dominant / predominant colour；a dominant player 常指在市场或竞赛中占优势的一方。
+183|超过数字、上限或预期用 exceed，如 exceed the speed limit 或 exceed expectations。transcend 较正式，多用于超越文化边界、局限或分歧，强调超出某种范围或不受其约束。
+184|certificate 是一份证明文件，可证明毕业、培训、出生等事实。credentials 常用复数，指表明资格、能力或身份的资历与证明材料；登录界面里的 login credentials 通常指账号、密码等身份验证信息。
+185|物体绕轴扭转常用 twist；形状、声音、图像失真常用 distort。在“歪曲事实”上两者有重叠，twist someone's words 常暗示有意曲解，distort the facts 也可指无意造成的失真。
+186|strap 侧重用带子绑住或固定；bandage 侧重用绷带包扎伤处；tape 侧重用胶带粘牢，也可用运动贴布固定关节。动作对象有重叠，例如脚踝既可 bandage 也可 tape，区别在目的和材料。
+187|tuck 侧重把东西塞好、掖好，人体动作也可说 tuck your knees in。huddle 侧重人挤在一起，或独自缩成一团，常因寒冷、害怕或为了靠近交谈。
+188|蜂蜇、伤口遇刺激或话语伤人可用 sting；尖物轻扎用 prick，刀等用力刺入用 stab，强调刺穿或打孔用 pierce。bite 通常涉及牙齿或咬刺型口器。burn 强调灼热感，tingle 是轻微的麻刺感，smart 常指伤处或眼睛刺痛。
+189|表示居住时 dwell 较书面，通常用 dwell in 加地点；inhabit 是及物动词，直接接地点，常用于物种、族群和栖息地。dwell on 是反复想或谈论某事，属于另一个搭配。
+190|flare 强调突然变亮、变旺或恶化；blaze 指火势猛烈，flash 指短暂闪光，flicker 指忽明忽暗，glow 指较稳定的光。erupt 强调突然爆发，ignite 强调点着或开始燃烧，swell 强调增大或肿胀。症状复发加重常用 flare up；火灾、战争等突然发生常用 break out。flair 表示天赋或风格。
+191|兑券、积分常用 redeem；互换或退换用 exchange，转换形式或币种用 convert。取回所属物用 reclaim，去取回某物用 retrieve，恢复或找回用 recover。挽回自己的过失可说 redeem oneself；compensate for 是弥补损失，rectify 是纠正问题，atone for 是为过失赎罪，rescue 是救人脱险。
+192|overtake 突出追上并超过，适用于超车或排名反超；exceed 常指超过数字、上限或预期；transcend 强调超越边界或局限；surpass 常用于在成绩、质量上胜过；outstrip 强调比较中的明显超出，常用于需求和供给、增长率。
+193|在“拧螺母的扳手”这一义项上，美国英语常用 wrench，英国英语常用 spanner。固定名称仍有区别，英国英语也用 torque wrench；英式 adjustable spanner 在美国通常叫 adjustable wrench。
+194|两者都可表示鄙视。despise 侧重强烈而往往持续的轻视或厌恶；scorn 常突出轻蔑表现或不屑接受，可说 scorn an offer 或 scorn to apologize。scorn 也可作名词，如 pour scorn on。
+195|expenditure 偏正式，常用于预算、总支出或某类开支，如 public expenditure。expense 可指某笔花费，expenses 是各项费用。at the expense of 是“以……为代价”；描述能量消耗可用 energy expenditure。
+196|obstruct 突出形成障碍，block 常突出堵住通道或阻止接触。hinder、hamper、impede 通常表示让事情更难或更慢；prevent 是使其没有发生。inhibit 常表示抑制反应、生长或行为；interfere with 表示干扰，interfere in 强调插手别人的事。
+197|hate 最常作动词，hate doing 和 hate to do 都可用。hatred 是名词，常指强烈、持续的憎恨，常见 hatred of 或 hatred for。hate 也能作名词，如 hate speech 和 a look of hate。
+198|list 是任意目的的清单，动词表示列出。inventory 常指库存、资产或物品的详细清册，或清册记载的库存本身。shopping list 是购物清单，take inventory 可指盘点。
+199|devise 强调动脑想出实用方案、方法或策略，如 devise a plan。invent 常指发明以前没有的设备或产品，也可指编造故事或借口。两者都可接 method 等词，一个强调想出解决办法，一个强调创制的新颖性。
+200|rough 侧重表面不平或处理不够精细，coarse 多指纤维或颗粒较粗。harsh 可形容刺激感官或严厉的言辞，rude 侧重失礼，crude 可指未精炼或制作简陋。asperity 是名词，常指语气尖刻。
+201|pull 最通用。tow 常指牵引车船，drag 常指拖着物体沿地面移动，haul 强调用力搬运，draw 常表示把物体拉向一侧，tug 是一扯，jerk 强调突然猛拉。
+202|prudent 强调权衡后作稳妥决定，discreet 强调言行低调、顾及隐私，scrupulous 强调严格守原则或一丝不苟，cautious 强调防风险，careful 常指用心避免错误。
+203|noticeable 侧重容易察觉，remarkable 强调值得关注，prominent 指显眼或地位突出，outstanding 多指卓越，conspicuous 是很容易引起注意，salient 指值得关注的要点，striking 强调印象强烈，obtrusive 指显眼得碍事或惹人烦。
+204|blame 强调归责，accuse 指控具体行为，criticize 指出缺点。condemn 强烈谴责，denounce 常是公开谴责或揭发，deplore 表达强烈反对或痛惜。scold 常指训斥，rebuke 偏正式严厉，reproach 含失望与责备，scorn 重在轻蔑。be under fire for 的主语是被批评的一方。
+205|agony 强调痛苦剧烈，anguish 常强调内心的极度痛苦。torment 侧重煎熬或反复折磨，torture 多指施加的酷刑，也可比喻难熬。grief 常指面对重大失去的悲痛，sorrow 泛指悲伤，misery 强调痛苦的处境，distress 常指焦虑、痛苦或陷入困境。
+206|外在诱因常用 incentive，起刺激作用的因素用 stimulus，推进事物的动力用 impetus，自身动机用 motivation，一时冲动用 impulse。动词里，motivate 和 inspire 强调激发动力，encourage 强调鼓励，spur 和 impel 侧重推动行动，prompt 常表示促使作出反应。irritate 指刺激身体或惹恼，provoke 往往引发强烈反应。
+207|surprise 是一般的意外，startle 强调突发刺激让人一惊。amaze 常指惊叹，astonish 和 astound 表示强烈惊讶。scare、frighten 指使人害怕，terrify 指极度恐惧，alarm 常指对潜在危险的担忧，intimidate 涉及威压或信心受挫。shock 偏震惊或不安，stun 常突出一时反应不过来。dazzle 可指晃眼或使人赞叹，dazzling 指夺目，stunning 常用于美景或令人震惊的结果。

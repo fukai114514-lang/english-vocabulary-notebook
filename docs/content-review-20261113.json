@@ -28,15 +28,15 @@
   "reviewed_hash_changes": {
     "content/base.html": {
       "before": "e35780c8f9b7df58d94c6e1e1a02cd26f71442d9f090b0d915907cc2d815321c",
-      "after": "39f0c630f473bdadfd5dc90e868b19275fd5315cd51b63a6853ea439ea22dfc0"
+      "after": "8105ece073920b2fb84adc7eada559bdcee69a1870131a06f5c63a23b53516fc"
     },
     "content/comparisons.txt": {
       "before": "bb1517ab3048e7be38865bb55924932ea12aa025ffc2993f263443de7a3b24b5",
-      "after": "5f99bce7d3dd29830fd6ac35ae0dd9a1e5350105076813ce2dc3c3fdff2d9cc3"
+      "after": "889a83bc656ae69480e244c98a88fefcc87d80ca3bbb6ff8cfb3149a2ae7c588"
     },
     "content/english-captions.txt": {
       "before": "5d77ef51b0fc64f7ceb2036f224be862b16f1aaa25b3c5f6f4a482e170b66ca4",
-      "after": "2836a48592efa3b2b08e8f47f2749a417398b6ba923ff4caf3f357ea54ee7bdc"
+      "after": "453d21e7efc8bb936602ccf19076435144ad2e2dfed56bc0a8299152cd9a4cb8"
     },
     "content/phrases.json": {
       "before": "cf0ce039d4e8a2177406488dad72d5f300489ef0c3403e15381669448f4eec68",
@@ -44,11 +44,11 @@
     },
     "content/selection-notes.txt": {
       "before": "64251a0e460792d044cae37a319c1fadaf11627a34ed14b25882c93390611434",
-      "after": "1fce2b09d2f211153d177bc8c41ad6b67e35d07dab5febb3f2d642174409ead3"
+      "after": "c25c02860831f91290dd5841d02a2807627b4e2e08f9fa940562128f732a425e"
     },
     "content/vocabulary.json": {
       "before": "dfc789237049c3a31edf6b207c2045cac9dcb0f3d4ed5a1e1c77d15f3cb432d6",
-      "after": "b8b0e5646643a0f3457efca6d8e96eea403e41869b7c45857400f2dd0f55f398"
+      "after": "83e07745b534a958ffc37057398ca6dec274f915a39e70e4b7e9363cbd5b78b9"
     },
     "dist/index.html": {
       "before": "edcb5801128f3051d2824dec961fc9d871a4f22a89185677b5b9f2ec41a8b316",
@@ -56,12 +56,12 @@
     },
     "dist/search-index.json": {
       "before": "5ef7b307be8e0f13949a00ef2e061c8f7f12398374bf8acfe3515bec520fe8ef",
-      "after": "8aa9e09f7c30acd67904574f6a70ee75690c8a3cd8bc238f448dd3862f1d2cf6",
+      "after": "9ef1473a4cb0c9e5d02ee71d4564cbba5cb8f22202f2c1fae2b002937f584a9c",
       "reason": "Reviewed screenshot update adds 14 words and restores sore."
     },
     "dist/vocabulary.json": {
       "before": "56dc3ec41dc41faba71acd29c399587170b1efac83ca8e96460ddea9294494e2",
-      "after": "86c271d2c5eb38a7d73bd5e064de7ecc8ab0406364cc09de13f87297cbcb370b",
+      "after": "906072702a686586fdd0dec5b34cccf23e116819b15891d475754fbbe935cbe4",
       "reason": "Reviewed screenshot update adds 14 words and restores sore."
     },
     "scripts/audit_baseline.py": {
@@ -78,12 +78,12 @@
     },
     "migration/reviewed-changes-3.0.json": {
       "before": "e7e6ea5f7abdace38ed0e898dad525d28860187549e81f5c7ba9c8ccbebd9074",
-      "after": "25510131df24767557ef92f8b9a9d07489ac0226d46800fa6c0841dacbd3570c",
+      "after": "49a9d7e533c394965ac0a44b117abc002d398dcb4dfd546a2b60fc3b61ec0420",
       "reason": "Reviewed ledger update for the homepage library index and shared sidebar destinations."
     },
     "migration/ui-content-baseline.json": {
       "before": "3129c3725e879c19499eebd538f7985ad4ddba6a28563471fb79ec37a98095c6",
-      "after": "190dc423b72adb702c0e60f66af440dfe253a8a138c24129f6c1527519118af9",
+      "after": "d2482004711a7d6b4b1cd9110d058029d73748a6ef7743e2b8954ff07cc69c96",
       "reason": "Reviewed screenshot update adds 14 words and restores sore."
     },
     "content/article-dictionary.json": {

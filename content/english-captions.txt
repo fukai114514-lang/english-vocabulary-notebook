@@ -405,3 +405,169 @@ presume|To take something as probably true based on what seems reasonable or on 
 assume|To accept something as true without confirming it, often as a basis for thinking or acting.
 guess|To give an answer or estimate without knowing it for sure.
 suppose@171|To think something is probably true, or to consider a situation as a possibility.
+rectify|To put a mistake or an unsatisfactory situation right.
+correct|To fix a mistake or point out what is wrong.
+avert|To prevent something harmful from happening, or turn your eyes away.
+prevent|To stop something from happening or someone from doing something.
+ward off|To repel or protect yourself against something harmful or unwanted.
+forestall|To prevent something by taking action in advance.
+gauge|To measure something or form a judgment about its level or likely reaction.
+measure|To find the size, amount or level of something using an instrument or standard.
+estimate|To make an approximate calculation or judgment based on available information.
+lapse|To stop being valid, often because something was not renewed or maintained.
+expire|To reach the end of the period during which something is valid.
+incur|To become subject to a cost, loss, penalty or other unwelcome consequence.
+court|To act in a way that makes something unwelcome more likely.
+stagnant|Not flowing, growing or developing.
+static@177|Not moving or changing.
+custom|A traditional or established way of behaving in a community.
+convention|A generally accepted way of doing or representing something.
+conspire|To plan secretly with others to do something wrong or harmful.
+plot@179|To make a secret plan, especially to do something harmful.
+scheme@179|To make secret or dishonest plans to gain an advantage.
+intrigue@179|To make secret plans, often to gain power or undermine someone.
+contrive@179|To manage to do something through skill or careful planning.
+optimum|Best for a particular purpose or set of conditions.
+prime|Of first importance or of particularly high quality.
+futile|Unable to produce the desired result.
+vain|Failing to achieve what was intended.
+dominant|More powerful, influential or noticeable than others.
+predominant|More common or widespread than anything else of its kind in a situation.
+transcend|To go beyond the limits of something, especially a boundary or distinction.
+exceed|To be greater than an amount, limit or expectation.
+credential|Evidence of a person's identity, qualifications or suitability.
+certificate|An official document recording a fact, qualification or achievement.
+distort|To change the shape, sound or meaning of something so that it differs from the original.
+twist|To turn or bend something, often around an axis, or change the meaning of what was said.
+strap|A strip used for carrying or fastening, or to fasten something with such a strip.
+bandage|A strip of material used to cover or support an injury, or to apply one.
+tape|An adhesive strip, or to attach or secure something with it.
+tuck@187|To put, push or fold something into a small or enclosed space.
+huddle|To crowd close together or draw the body into a small, bent position.
+sting|To cause sharp or burning pain, as an insect or irritating substance can.
+prick|To make a small hole or cause a brief pain with a sharp point.
+stab|To thrust a pointed object forcefully into or toward something.
+pierce|To go through something or make a hole in it with a point.
+bite|To cut or grip with the teeth, or wound the skin with biting mouthparts.
+burn|To feel hot and painful or cause injury by heat or irritation.
+tingle|To feel a series of small, slight prickling sensations.
+smart|To feel a sharp, burning pain or suffer from hurt pride.
+dwell|To live in a place, especially in literary or formal writing.
+inhabit|To live in an area as a person, population or species.
+flare|To burn more brightly or intensely all of a sudden.
+blaze|To burn fiercely or shine very brightly.
+flash|To produce or appear as a sudden, brief light.
+flicker|To shine unsteadily, repeatedly becoming brighter and dimmer.
+glow|To give out steady, often soft light.
+erupt|To burst out suddenly and often violently.
+ignite|To catch fire or cause something to start burning.
+swell|To become larger or increase in size or amount.
+redeem|To use a voucher or points to obtain value, or to make up for a past failure.
+exchange@191|To give one thing and receive another in its place.
+convert|To change something from one form, unit or currency into another.
+reclaim|To get back something that belonged to you or that you lost.
+retrieve|To get and bring back something, or find stored information.
+recover|To return to a normal state or get back something that was lost.
+compensate|To make up for a loss or disadvantage, often by paying someone.
+atone|To do something to make up for a wrong you have committed.
+rescue|To save someone or something from danger or serious difficulty.
+overtake|To catch up with and pass someone or something.
+surpass|To be better or greater than someone or something.
+outstrip|To become greater than something else, often by a considerable amount.
+wrench|A tool for gripping and turning nuts, bolts or similar fittings, especially in US English.
+spanner|A tool for gripping and turning nuts or bolts, especially in UK English.
+scorn@194|To show contempt for something or refuse it because you consider it unworthy.
+despise|To feel very strong dislike or contempt for someone or something.
+expenditure|The amount spent, especially by an organization or for a particular purpose.
+expense|A cost that must be paid, or the money spent on something.
+obstruct|To get in the way of passage, sight or progress.
+hinder|To make an action or process harder to carry out.
+hamper|To make movement, work or progress difficult by imposing a constraint.
+impede|To slow down or obstruct movement or progress.
+block@196|To stop passage, access or movement by putting something in the way.
+inhibit|To slow down, limit or restrain a process or action.
+interfere|To disrupt a process or become involved where your involvement is unwelcome.
+hate|To dislike someone or something very strongly.
+hatred|A strong feeling of dislike or hostility.
+list|A set of items written or presented one after another, or to set them out in this way.
+inventory|A detailed record of goods or property, the goods themselves, or to make such a record.
+devise|To develop a plan, method or solution by thinking it through.
+invent|To create something for the first time or make up something untrue.
+rough|Uneven to the touch or approximate in detail.
+coarse|Made of relatively large particles or thick threads.
+harsh|Unpleasantly strong or severely critical.
+rude|Showing a lack of politeness or respect.
+crude|Made without refinement or still in a raw state.
+asperity|Sharpness or severity of tone or manner.
+tow|To pull a vehicle or boat behind another.
+drag|To pull something along a surface, often with effort.
+draw|To pull or move something in a direction.
+pull|To apply force to move something toward oneself or in a direction.
+haul|To pull or transport something heavy with effort.
+tug|To pull something with a short, firm movement.
+jerk|To move or pull suddenly and sharply.
+prudent|Showing sound judgment about future risks.
+discreet|Careful to avoid attention or revealing private information.
+scrupulous|Extremely careful about accuracy or doing what is right.
+cautious|Careful to avoid danger or unnecessary risk.
+careful|Giving attention to avoid mistakes or harm.
+noticeable|Easy enough to notice.
+remarkable|Unusual or impressive enough to deserve attention.
+prominent|Easily seen or important and well known.
+outstanding|Exceptionally good compared with others.
+conspicuous|Very easy to see or notice.
+salient|Especially important or noticeable in a discussion or situation.
+striking|Very noticeable in a way that makes a strong impression.
+obtrusive|Noticeable in a way that is unwanted or distracting.
+blame|To hold someone or something responsible for a problem.
+accuse@204|To say that someone has done something wrong.
+condemn|To express strong disapproval of something.
+scold|To speak angrily to someone about something they did.
+denounce|To publicly condemn someone or something.
+reproach|To express disappointment or disapproval about a fault.
+rebuke|To express sharp or formal disapproval of someone's conduct.
+deplore|To strongly disapprove of or deeply regret something.
+criticize|To point out faults or express disapproval.
+scorn@204|To regard or treat something with contempt.
+be under fire for|To face intense criticism because of something.
+agony|Very severe physical or mental pain.
+anguish|Intense mental suffering or distress.
+torment|Severe or persistent physical or mental suffering.
+torture|The deliberate infliction of severe pain, or an ordeal that feels extremely painful.
+grief|Deep sadness, especially after a death or major loss.
+misery|A state of great unhappiness or suffering.
+distress|A state of great worry, suffering or danger.
+sorrow|Sadness caused by loss, disappointment or misfortune.
+incent|To encourage an action by offering an incentive.
+incentive|Something that encourages a person to do something.
+stimulate|To encourage greater activity, interest or development.
+stimulus|Something that produces a reaction or increases activity.
+irritate|To cause soreness or make someone annoyed.
+irritation|Physical soreness or a feeling of annoyance.
+motivate|To give someone a reason or desire to act.
+motivation@206|A reason for acting or a willingness to act.
+impetus|A force or event that helps something begin or progress.
+encourage@206|To give someone confidence or make an action more likely.
+excite|To make someone feel enthusiastic or arouse interest.
+provoke|To cause a reaction, often a strong or angry one.
+prompt@206|To cause or encourage someone to take a particular action.
+spur|To prompt action or make development happen faster.
+rouse@206|To wake someone or stir a feeling or reaction.
+inspire|To encourage someone to act or give them new ideas.
+impulse|A sudden desire to act without thinking carefully.
+impel|To drive or urge someone strongly to act.
+startle|To make someone react suddenly with surprise or alarm.
+surprise|To make someone feel something is unexpected.
+amaze|To surprise someone greatly, often by being impressive.
+astonish|To make someone feel very surprised.
+astound|To cause very great surprise or amazement.
+intimidate|To frighten someone or make them feel less confident, sometimes to influence what they do.
+frighten|To make a person or animal afraid.
+alarm|To make someone worried or afraid about a possible danger.
+terrify|To make someone extremely afraid.
+scare|To make someone feel afraid.
+stun|To surprise or shock someone so much that they cannot react for a moment.
+shock|To make someone feel very surprised or upset.
+dazzle|To make it hard to see with bright light, or impress someone greatly.
+dazzling|Extremely bright or so impressive that it captures attention.
+stunning|Extremely beautiful or impressive, or very surprising.
