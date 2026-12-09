@@ -1,1 +1,0 @@
-window.notebookSpeech.bindReferenceWords();

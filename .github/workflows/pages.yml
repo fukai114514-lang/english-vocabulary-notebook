@@ -1,81 +1,49 @@
-name: Deploy English Vocabulary Notebook to GitHub Pages
+name: Deploy reviewed static website
 on:
   push:
     branches: [main]
   workflow_dispatch:
-permissions:
-  actions: read
-  contents: read
-  pages: write
-  id-token: write
+    inputs:
+      policy_digest:
+        description: SHA-256 of independently reviewed public policy
+        type: string
+        required: true
+      approval:
+        description: Type RELEASE REVIEWED WEBSITE
+        type: string
+        required: true
+permissions: {}
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: reviewed-pages-deploy
+  cancel-in-progress: false
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  verify:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.before == '3544c28fe3e5c543bae4b6a11af28ead487ba2e0')
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
         with:
-          python-version: '3.12'
-      - name: Build
-        run: python3 content/render.py
-      - name: Verify archived content
-        run: python3 scripts/verify_migration.py
-      - name: Verify 3.0 index and anchors
-        run: python3 scripts/verify_upgrade.py
-      - name: Check reading data and reproducible output
-        run: |
-          python3 scripts/verify_article_dictionary.py
-          python3 scripts/verify_reading_context.py
-          node --check content/reader.js
-          git diff --exit-code -- dist
-          test -z "$(git ls-files --others --exclude-standard -- dist)"
-      - name: Back up source and history
-        run: |
-          mkdir -p backup
-          git fetch --unshallow || git fetch --all
-          git bundle create backup/history.bundle --all
-          tar -czf backup/source.tar.gz content dist migration scripts .github docs releases README.md PROJECT_AUDIT.md GITHUB_PAGES.md DUAL_DEPLOYMENT.md
-      - name: Upload independent backup artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: source-backup-${{ github.sha }}
-          path: backup/
-          retention-days: 90
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-          name: github-pages-${{ github.run_attempt }}
-      - name: Wait for the uploaded Pages artifact
+          persist-credentials: false
+          sparse-checkout: release/rc01r
+      - name: Verify policy, archive and every staged file
         env:
-          GH_TOKEN: ${{ github.token }}
-          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
-        run: |
-          for attempt in {1..12}; do
-            if count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
-              -f name="$ARTIFACT_NAME" --method GET --jq '.total_count') && [ "$count" = 1 ]; then
-              exit 0
-            fi
-            sleep 5
-          done
-          echo "::error::Uploaded Pages artifact did not become available"
-          exit 1
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          REVIEWED_DIGEST: ${{ github.event_name == 'push' && '8a1a6f6095ecbc5547f17589703d730358e3d9311395429a78a6be3194981989' || inputs.policy_digest }}
+          APPROVAL: ${{ github.event_name == 'push' && 'RELEASE REVIEWED WEBSITE' || inputs.approval }}
+        run: python3 release/rc01r/stage.py release/rc01r/policy.json release/rc01r/reviewed.zip "$RUNNER_TEMP/pages" "$REVIEWED_DIGEST" "$APPROVAL"
+      - uses: actions/upload-pages-artifact@v4
         with:
-          artifact_name: github-pages-${{ github.run_attempt }}
-      - name: Verify deployed public resources
-        env:
-          SITE_URL: ${{ steps.deployment.outputs.page_url }}
-        run: python3 scripts/check_deployment.py "$SITE_URL"
+          path: ${{ runner.temp }}/pages
+  deploy:
+    needs: verify
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

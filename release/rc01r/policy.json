@@ -1,0 +1,154 @@
+{
+ "archive": "77c834f38070fc7463e301a405d281f4c349707defd228df59819af0eafede7e",
+ "files": {
+  "THIRD-PARTY-NOTICES.txt": {
+   "basis": "reviewed-projection",
+   "bytes": 105,
+   "sha256": "595c3b5a21f7179b39418bbd4d78626e5aefc5caa3ba6a1259dba93c2cf9f414"
+  },
+  "business-travel-airfares.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16860,
+   "sha256": "beae434de312bf1b2ac9e061244f5f0662f31083157a2ffebc49917ab949df70"
+  },
+  "busyness-as-status.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16556,
+   "sha256": "a07f2e9ad661a20ca44e93123aef3451fc04b61b827f1a9f9ded465ebc53687e"
+  },
+  "collocations.html": {
+   "basis": "reviewed-projection",
+   "bytes": 23717,
+   "sha256": "3f28bc5c8263b75b2f47226cc9071404a1c10c36b38abb4b377825ec37f38c19"
+  },
+  "common-mistakes.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15896,
+   "sha256": "f8ef2a847cb7dcf4400ca5c40db04d4029bca0d1c6c04e2a18189b442602a5d3"
+  },
+  "hobbies-and-work.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16231,
+   "sha256": "c33025b581c886deed1e258563bfe81991a32f6b54d5dd20f5765140ed2a1491"
+  },
+  "how-to-fix-the-internet.html": {
+   "basis": "reviewed-projection",
+   "bytes": 17415,
+   "sha256": "16e0c5f7057605f00e2ee439d6144b355d9d9d1b41e3ec923de0821ce254fd75"
+  },
+  "idioms-and-expressions.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15902,
+   "sha256": "5150dcd6bc1ddd9a9741f22f482d9c7980b59e8230e6852f6a3844e8eb493fa8"
+  },
+  "index.html": {
+   "basis": "reviewed-projection",
+   "bytes": 945726,
+   "sha256": "67bdad174a0be3a9d4584a138a08b0879f52bc7cfde69cceadafa45cf8bfb665"
+  },
+  "interface.js": {
+   "basis": "reviewed-projection",
+   "bytes": 21655,
+   "sha256": "ce0b0462672a2e7b71017db63522fe72a195cf0d2e798d7d5cb837a7468d79a7"
+  },
+  "motherhood.html": {
+   "basis": "reviewed-projection",
+   "bytes": 17090,
+   "sha256": "a778f12f90112940c44cff91777f4c45fcb079def9d68ea7c3571ec980f314e0"
+  },
+  "multitasking-and-performance.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16786,
+   "sha256": "0e1dbb15aa9d29d86eb939b396a1f94efba4847bd88087a5bef78f959a926678"
+  },
+  "nap.html": {
+   "basis": "reviewed-projection",
+   "bytes": 20245,
+   "sha256": "10ab3268455816bd375f0f999ea58c61ed8144cf200d03ea86b4dbe4a3b3382f"
+  },
+  "paternity-leave.html": {
+   "basis": "reviewed-projection",
+   "bytes": 17646,
+   "sha256": "c73717b2d6d840bb971d9809156cd138d7c845cea17b98e0519a8dad23b40ba5"
+  },
+  "phrasal-verbs.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15920,
+   "sha256": "4f9b3576ebb171dc6c046210cb081103f01d2dcfbd441c384c822d696225e8dd"
+  },
+  "politics-and-evidence.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16530,
+   "sha256": "783941ade335eb1c6ed50aa42166855c7c626556a00d7a0190f4461f46bbd86b"
+  },
+  "polysemy.json": {
+   "basis": "reviewed-projection",
+   "bytes": 292357,
+   "sha256": "5e9f12f181ad72e7a12ccbea9b765dc400082bd05db4f74b65dc9b8969c3aa6b"
+  },
+  "pronunciation-lab.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15906,
+   "sha256": "14d8185209234312d4e75cfc1a0973b5a78dd9efe505eb656896a65ae523ed3b"
+  },
+  "pronunciation.js": {
+   "basis": "reviewed-projection",
+   "bytes": 44,
+   "sha256": "4cdf8211ed4654f282558e5529c295f0d24ce8160613a982fc91bcfd56c4c24f"
+  },
+  "reader.js": {
+   "basis": "reviewed-projection",
+   "bytes": 11402,
+   "sha256": "5d1694d87cb834b1b0d36e0149444dc5a734a5d748db7c85f088e05e25bd96f6"
+  },
+  "register-and-tone.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15929,
+   "sha256": "1ff55cc351d977848c38f7cdeba1c6581985b14c6bab169b3dfe707aa94de3ff"
+  },
+  "rivalry-and-entrepreneurship.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16645,
+   "sha256": "1ea12d7fc121870347435ca9109e1c9c904760b1b15fe6cbab1e829ae12f8b42"
+  },
+  "search-index.json": {
+   "basis": "reviewed-projection",
+   "bytes": 822111,
+   "sha256": "a338abdb313394db01d6cc251974b4bd805244ac23928b286dcf6df8bf40e806"
+  },
+  "search.css": {
+   "basis": "reviewed-projection",
+   "bytes": 43978,
+   "sha256": "0517446f75c50447a8a978a3185b5c0a8e85dee50a1ec2a60126ce951bd3cd96"
+  },
+  "search.js": {
+   "basis": "reviewed-projection",
+   "bytes": 14303,
+   "sha256": "8c2a90b93ccbc56a3718edd0b44b60d75a2a44aca17dbb3eeceb6878ba66adc3"
+  },
+  "vocabulary.json": {
+   "basis": "reviewed-projection",
+   "bytes": 1506477,
+   "sha256": "906072702a686586fdd0dec5b34cccf23e116819b15891d475754fbbe935cbe4"
+  },
+  "vpn-privacy.html": {
+   "basis": "reviewed-projection",
+   "bytes": 16507,
+   "sha256": "ae73f4c7c51508ea4232518a412ea55587db43dd126313f7c11b6891ffbb475f"
+  },
+  "word-families.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15916,
+   "sha256": "dfca1ac4557491d4081c468e30bd416f04c3ae45b33d201728e50007d0718d39"
+  },
+  "word-patterns.html": {
+   "basis": "reviewed-projection",
+   "bytes": 15887,
+   "sha256": "f257759310d94d6c05f756645d3480166e3911b6089284ac4c031e589046ecfd"
+  }
+ },
+ "inputs": "6f11c1d895e663f34010dd47f0493bdf3f66fe0e2fd963d9a5a770c9c4afdb49",
+ "scan": "PASS",
+ "schema": "rc01r-pages/1",
+ "source": "3544c28fe3e5c543bae4b6a11af28ead487ba2e0"
+}
